@@ -4,7 +4,9 @@
 I build end to end: agent SDKs, RAG pipelines, gateway APIs, chat UIs, and the Kubernetes infrastructure they run on.
  
 - 🤖 **Now:** At **Bell**, I architected **MILO**, an internal conversational AI framework. It runs 5 production agents (meeting summaries, BI, workflow automation, data analysis) and has grown from dozens to hundreds of conversations per week.
+
 - 🧰 **Building:** Python agent SDKs on **Google Vertex AI / ADK**, a language-agnostic agent gateway (Python, Java, Go), and reusable Web Component chat UIs.
+
 - 🛠️ **Agentic development:** I help teams adopt **AI harnesses**, custom skills, agentic workflow and **MCP servers**.
 - 💬 **Ask me about:** AI agents, RAG, LLM observability (Langfuse), MCP, TypeScript, Node.js, Vue/Nuxt, Kubernetes, GCP / Azure, Elasticsearch.
 - 🇫🇷 / 🇬🇧 Bilingual French / English · Engineer from IMT Lille Douai (École des Mines)
@@ -14,9 +16,13 @@ I build end to end: agent SDKs, RAG pipelines, gateway APIs, chat UIs, and the K
 #### 🛠️ Tech I use
  
 **AI & Agents:** Vertex AI · Google ADK · LlamaIndex · Langfuse · MCP · Claude Code · RAG
+
 **Languages:** TypeScript · Python · JavaScript · Go · Java · PHP
+
 **Web:** Node.js · Vue.js · Nuxt · React / React Native · GraphQL · REST · Web Components
+
 **Data:** PostgreSQL · MySQL · MongoDB · Redis · Elasticsearch · RabbitMQ · Azure Data Explorer
+
 **Cloud & DevOps:** GCP · Azure · AWS · Docker · Kubernetes · GitHub Actions · GitLab CI
  
 ---
